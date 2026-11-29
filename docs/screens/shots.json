@@ -1,39 +1,11 @@
 {
   "items": [
-    {
-      "file": "01-today-classic.png",
-      "ru": "Сегодня",
-      "en": "Today"
-    },
-    {
-      "file": "06-meds.png",
-      "ru": "Лекарства",
-      "en": "Medicines"
-    },
-    {
-      "file": "09-health.png",
-      "ru": "Заметки",
-      "en": "Notes"
-    },
-    {
-      "file": "11-report.png",
-      "ru": "Отчёт врачу",
-      "en": "Doctor report"
-    },
-    {
-      "file": "08-med-calendar.png",
-      "ru": "Календарь",
-      "en": "Calendar"
-    },
-    {
-      "file": "15-appearance-styles.png",
-      "ru": "Стили карточки",
-      "en": "Card styles"
-    },
-    {
-      "file": "13-help-missed.png",
-      "ru": "Справка",
-      "en": "Help"
-    }
+    { "file": "01-today-classic.png", "ru": "Сегодня", "en": "Today" },
+    { "file": "06-meds.png", "ru": "Лекарства", "en": "Medicines" },
+    { "file": "09-health.png", "ru": "Заметки", "en": "Notes" },
+    { "file": "11-report.png", "ru": "Отчёт врачу", "en": "Doctor report" },
+    { "file": "08-med-calendar.png", "ru": "Календарь", "en": "Calendar" },
+    { "file": "15-appearance-styles.png", "ru": "Стили карточки", "en": "Card styles" },
+    { "file": "13-help-missed.png", "ru": "Справка", "en": "Help" }
   ]
 }

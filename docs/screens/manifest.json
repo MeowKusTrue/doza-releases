@@ -1,0 +1,165 @@
+{
+  "version": "1.0.6",
+  "images": [
+    {
+      "file": "ru/dark/01-today-classic.png",
+      "bytes": 234071,
+      "sha256": "ccc29e4a33db5423655506dc6c5a59060ec9638237e7b1ca1ff9c0e1639f832d"
+    },
+    {
+      "file": "ru/dark/04-today-focus.png",
+      "bytes": 229132,
+      "sha256": "f04295032cb65bc3161a5c17d0954c5d7e3b24a4d91cf1e7bce86680675a2a1d"
+    },
+    {
+      "file": "ru/dark/06-meds.png",
+      "bytes": 221711,
+      "sha256": "534db10e646b574a2752abd8ccdc28af6689aa746b289a8cc00047b859d4749d"
+    },
+    {
+      "file": "ru/dark/08-med-calendar.png",
+      "bytes": 199341,
+      "sha256": "f3fb94ae6cc2be178618a32e5ca088610143d9a2933f059f6e3ae1fa2bec731f"
+    },
+    {
+      "file": "ru/dark/09-health.png",
+      "bytes": 209004,
+      "sha256": "046d770bc51a2b981b2bc21f7e572ba0eedfb8e6028e2763861c4b75becc0ff7"
+    },
+    {
+      "file": "ru/dark/11-report.png",
+      "bytes": 194304,
+      "sha256": "866cc75eef9b81e862be730803c4e4ba73c97d8a71ceea0070c8a712e8ab529d"
+    },
+    {
+      "file": "ru/dark/13-help-missed.png",
+      "bytes": 295125,
+      "sha256": "9efe540e87851beb6fedeec3c85209d76855417cc2263fb0ed86b35ecc63acd1"
+    },
+    {
+      "file": "ru/dark/15-appearance-styles.png",
+      "bytes": 210402,
+      "sha256": "12de33e52163d14b0a11b5d04871121d6218d35e2fbe3caa8596b0f8ad9df856"
+    },
+    {
+      "file": "ru/light/01-today-classic.png",
+      "bytes": 221956,
+      "sha256": "c5ae4762fd4b407fe5275ce830f05083fd8a89439a6352724b857cb8cc782bc8"
+    },
+    {
+      "file": "ru/light/04-today-focus.png",
+      "bytes": 228199,
+      "sha256": "b77c8299f1074f79011b560580bb445d9e44438b49b7750d03915db7230f94a2"
+    },
+    {
+      "file": "ru/light/06-meds.png",
+      "bytes": 219473,
+      "sha256": "603766886029839d11cca5eec249d80f8308706d8df02cce3ef5d138bed66bd8"
+    },
+    {
+      "file": "ru/light/08-med-calendar.png",
+      "bytes": 196061,
+      "sha256": "5e960535542fdb4c7c2f4e9d2a4976afc1aa784b68396ab48f335410fc398817"
+    },
+    {
+      "file": "ru/light/09-health.png",
+      "bytes": 209209,
+      "sha256": "1f8316a1a9d534db7f005172c415f1e909fbf6ecca4b74907bad1dc6adfe50d9"
+    },
+    {
+      "file": "ru/light/11-report.png",
+      "bytes": 194199,
+      "sha256": "fd9fd0b6a957e6c3d85f3db2fd229695c6108af3de2a52d3c231ae84dd907c84"
+    },
+    {
+      "file": "ru/light/13-help-missed.png",
+      "bytes": 293992,
+      "sha256": "e05e318afd576e704ab92c22f4db8d9abd167a8120312a1c2064396f7b773286"
+    },
+    {
+      "file": "ru/light/15-appearance-styles.png",
+      "bytes": 208505,
+      "sha256": "66b05bd67bdf163ceb86a356162fe6fb933a9608bc8f44670c9710722c7dea6f"
+    },
+    {
+      "file": "en/dark/01-today-classic.png",
+      "bytes": 242257,
+      "sha256": "a17166897e4926e8fd19b084fbe34dda2f4105d437f0e8b98153539778e4123d"
+    },
+    {
+      "file": "en/dark/04-today-focus.png",
+      "bytes": 233926,
+      "sha256": "95eaa5dde11471e8898416fab25a9b2f19e621faf39083bba2793d0e4ee6e4e9"
+    },
+    {
+      "file": "en/dark/06-meds.png",
+      "bytes": 227041,
+      "sha256": "9fc31cfa2f76a6f28e77485e6c0c8905fb18582c89d469b9d83c4b250334b9f5"
+    },
+    {
+      "file": "en/dark/08-med-calendar.png",
+      "bytes": 202813,
+      "sha256": "116e91329771fa24ffcf27f7b757baf854c48af4912b3fb77a82accab8298e64"
+    },
+    {
+      "file": "en/dark/09-health.png",
+      "bytes": 215598,
+      "sha256": "069056296430e99651422484f1f9088f1e166cfdf7a34efafe399172dc1f1b37"
+    },
+    {
+      "file": "en/dark/11-report.png",
+      "bytes": 204682,
+      "sha256": "e956a52873382b335faee67fa3cc0064d0e9d985ee15d699b6b6f91a0e68b768"
+    },
+    {
+      "file": "en/dark/13-help-missed.png",
+      "bytes": 316150,
+      "sha256": "0301bc735d4be26c9a3d60410a60dfbfc79b19c3727c6d613937ca0ea2fe166a"
+    },
+    {
+      "file": "en/dark/15-appearance-styles.png",
+      "bytes": 206916,
+      "sha256": "72d20d10026de9c4da236d5212ff1d460f63cee3188aaed094c8689e6cd411e8"
+    },
+    {
+      "file": "en/light/01-today-classic.png",
+      "bytes": 250440,
+      "sha256": "83311e409d4eb492a2f2469a85142825b3634004d30cdb4088dc96d7d99fd5f6"
+    },
+    {
+      "file": "en/light/04-today-focus.png",
+      "bytes": 232907,
+      "sha256": "a39ee12f32244495ade6400e91eb854bb879ab5e832e6aba94c2bced41a608dc"
+    },
+    {
+      "file": "en/light/06-meds.png",
+      "bytes": 225315,
+      "sha256": "5ecb76a49f7aff1765ac77d26e0fc969cb5bf33371b75adf53cd8a35684627a6"
+    },
+    {
+      "file": "en/light/08-med-calendar.png",
+      "bytes": 207480,
+      "sha256": "1379bc790366c16c7f7bace294ff60b7782c571e0a48666915c652d31d96b84a"
+    },
+    {
+      "file": "en/light/09-health.png",
+      "bytes": 217737,
+      "sha256": "d87871d020db09f01668dbdcf57efa0ed24aa9d73ec143d9a39889136f6c9a7e"
+    },
+    {
+      "file": "en/light/11-report.png",
+      "bytes": 205080,
+      "sha256": "e37755113a0dbad3e57898a04717a9b232ac74293fe7172e92f1610694d34a12"
+    },
+    {
+      "file": "en/light/13-help-missed.png",
+      "bytes": 314012,
+      "sha256": "f44de1fbacf851bbc038d325b1f7f343703e9ebb4c4dbad759eb1127453b2b7e"
+    },
+    {
+      "file": "en/light/15-appearance-styles.png",
+      "bytes": 208329,
+      "sha256": "de9e2e08bd78dcfcf754c7d82f94ba9ff952459067a637bb55573bbb602412c4"
+    }
+  ]
+}

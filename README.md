@@ -16,7 +16,9 @@
 
 - Несколько приёмов в день, расписания по дням недели, через интервалы и циклами, курсы и приём по необходимости.
 - Локальные напоминания, отложенный приём, строгие напоминания, будильник и виджеты Android.
-- Четыре стиля карточек: классика, плитки, таймлайн и фокус. Компактные карточки с увеличенными фото; в фокусе фото и сведения о препарате расположены рядом. Режим «Стекло» на поддерживаемых устройствах.
+- Четыре стиля карточек: классика, плитки, таймлайн и фокус. Компактные карточки с увеличенными фото; в фокусе фото и сведения о препарате расположены рядом. Матовая blur-подложка в режиме «Стекло» на поддерживаемых устройствах и непрозрачный режим.
+- Пять вариантов фона: без фона, мягкий, круги, поток и Doodles. Движение можно выключить отдельно от материала карточек.
+- Необязательный выбор обращения и нейтральные формулировки по умолчанию; настройки доступны без повторного приветственного экрана.
 - Фото упаковки и рецепты, остаток лекарства и пополнение по цветной плашке на экране «Сегодня».
 - Удержание карточки приёма открывает настройки препарата; кнопка «Ещё» сохраняет остальные действия. На Android вкладки нижней панели можно переключать тапом или перетаскиванием индикатора.
 - Календарь приёмов с исправлением прошлых отметок, статистика и привычное время приёма.
@@ -60,6 +62,8 @@ Doza помогает следовать назначенному расписа
 ## English
 
 Doza tracks medicines, vitamins and treatment courses with local reminders, flexible schedules, stock tracking, health notes and PDF reports for your doctor. Core features work offline. The interface supports Russian and English, light and dark themes, and four dose card styles.
+
+Choose from five background modes with an independent motion setting. Glass cards use a frosted background on supported devices; an opaque material is also available. Address preferences are optional, with neutral wording by default.
 
 [Download the latest APK](https://github.com/MeowKusTrue/doza-releases/releases/latest), open it on your Android device and allow installation from the source you used. To update, install the new APK over the existing app; do not uninstall Doza first, as uninstalling erases its local data. Each release includes the APK's SHA-256 checksum file.
 
