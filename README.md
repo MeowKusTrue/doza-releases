@@ -1,70 +1,73 @@
 <div align="center">
 
-<img src="docs/logo.png" width="96" alt="Doza">
+**Русский** · [English](README.en.md)
+
+<a href="https://doz.hubcore.org"><img src="docs/hero-ru.webp" width="100%" alt="Doza на двух телефонах: список приёмов на сегодня и календарь за месяц"></a>
 
 # Doza
 
-**Лекарства, витамины и курсы вовремя.**
+Трекер лекарств, витаминов и курсов для Android. Работает без интернета, аккаунт не нужен.
 
-Напоминания, гибкие расписания, дневник самочувствия и отчёт врачу. Данные доступны офлайн. Русский и английский языки, тёмная и светлая темы.
+[![Последняя версия](https://img.shields.io/github/v/release/MeowKusTrue/doza-releases?style=flat-square&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=cdeb6b&labelColor=141210)](https://github.com/MeowKusTrue/doza-releases/releases/latest)
 
-[Скачать APK](https://github.com/MeowKusTrue/doza-releases/releases/latest) · [Сайт](https://doz.hubcore.org) · [Все релизы](https://github.com/MeowKusTrue/doza-releases/releases)
+**[Скачать APK](https://github.com/MeowKusTrue/doza-releases/releases/latest)** · [RuStore](https://www.rustore.ru/catalog/app/com.doza.app) · [AppGallery](https://appgallery.huawei.com/app/C120235097) · [Сайт](https://doz.hubcore.org)
 
 </div>
 
-## Возможности
+## Один день с Doza
 
-- Несколько приёмов в день, расписания по дням недели, через интервалы и циклами, курсы и приём по необходимости.
-- Локальные напоминания, отложенный приём, строгие напоминания, будильник и виджеты Android.
-- Четыре стиля карточек: классика, плитки, таймлайн и фокус. Компактные карточки с увеличенными фото; в фокусе фото и сведения о препарате расположены рядом. Матовая blur-подложка в режиме «Стекло» на поддерживаемых устройствах и непрозрачный режим.
-- Пять вариантов фона: без фона, мягкий, круги, поток и Doodles. Движение можно выключить отдельно от материала карточек.
-- Необязательный выбор обращения и нейтральные формулировки по умолчанию; настройки доступны без повторного приветственного экрана.
-- Фото упаковки и рецепты, остаток лекарства и пополнение по цветной плашке на экране «Сегодня».
-- Удержание карточки приёма открывает настройки препарата; кнопка «Ещё» сохраняет остальные действия. На Android вкладки нижней панели можно переключать тапом или перетаскиванием индикатора.
-- Календарь приёмов с исправлением прошлых отметок, статистика и привычное время приёма.
-- Дневник самочувствия с тегами и тяжестью симптомов, вопросы по препарату и PDF-отчёт врачу.
-- Режим КОК: день упаковки, схемы и справка по пропуску.
-- Импорт истории из MyTherapy (CSV), необязательные аккаунт и синхронизация.
-- Проверка обновлений при открытии приложения и установка нового APK.
+<a href="https://doz.hubcore.org/#shots"><img src="docs/day-ru.webp" width="100%" alt="Ролик: от утренней отметки в 08:02 до статистики за месяц в 22:40"></a>
 
-## Скриншоты / Screenshots
+На [сайте](https://doz.hubcore.org) этот день можно листать самому, в тёмной и светлой теме.
 
-Примеры с демонстрационными данными, тёмная тема. / Demo data, dark theme.
+## Экраны
 
-| Русский | English |
-| --- | --- |
-| **Сегодня**<br><img src="docs/screens/ru/dark/01-today-classic.png" width="220" alt="Doza: компактные карточки приёмов на экране Сегодня"> | **Today**<br><img src="docs/screens/en/dark/01-today-classic.png" width="220" alt="Doza: compact dose cards on the Today screen"> |
-| **Фокус**<br><img src="docs/screens/ru/dark/04-today-focus.png" width="220" alt="Doza: компактная карточка приёма в стиле Фокус"> | **Focus**<br><img src="docs/screens/en/dark/04-today-focus.png" width="220" alt="Doza: compact dose card in the Focus style"> |
-| **Отчёт врачу**<br><img src="docs/screens/ru/dark/11-report.png" width="220" alt="Doza: подготовка отчёта врачу"> | **Doctor report**<br><img src="docs/screens/en/dark/11-report.png" width="220" alt="Doza: preparing a doctor report"> |
+| | | | |
+| --- | --- | --- | --- |
+| <img src="docs/screens/ru/01-take.webp" alt="Отметка приёма слайдером"> | <img src="docs/screens/ru/02-day.webp" alt="Все приёмы на сегодня"> | <img src="docs/screens/ru/03-stock.webp" alt="Остаток лекарства"> | <img src="docs/screens/ru/04-calendar.webp" alt="Календарь приёмов"> |
+| <img src="docs/screens/ru/05-stats.webp" alt="Статистика за 30 дней"> | <img src="docs/screens/ru/06-note.webp" alt="Заметка о самочувствии"> | <img src="docs/screens/ru/07-report.webp" alt="Отчёт для врача"> | <img src="docs/screens/ru/08-look.webp" alt="Настройки внешнего вида"> |
 
-## Установка и обновление Android APK
+На снимках демонстрационные данные.
 
-1. Откройте [последний релиз](https://github.com/MeowKusTrue/doza-releases/releases/latest) и скачайте APK из раздела Assets.
-2. Откройте APK. При запросе Android разрешите установку для браузера или файлового менеджера, которым открываете файл.
-3. Нажмите «Установить» и откройте Doza. После установки разрешение для этого источника можно отозвать.
+## Что умеет
 
-Для обновления установите новый APK поверх имеющейся Doza. **Не удаляйте приложение перед обновлением:** удаление стирает его локальные данные. Для основных функций приложения интернет не обязателен.
+- **Напоминания и будильник.** Приём отмечается прямо в уведомлении. Можно отложить на 10, 30 или 60 минут.
+- **Расписание.** Каждый день, по дням недели, раз в несколько дней, раз в месяц, циклами или по необходимости.
+- **Запас и рецепт.** Остаток считается сам. Doza напомнит, когда пора купить ещё и когда заканчивается рецепт.
+- **Противозачаточные и цикл.** День упаковки, время таблетки, справка о пропуске и календарь цикла.
+- **Самочувствие и измерения.** Симптомы, давление, пульс, сахар, вес и температура.
+- **Опекун.** Близкий получит сигнал, если приём не отмечен.
+- **Виджеты.** Ближайший приём и список на сегодня на главном экране.
+- **Приватность.** Названия лекарств можно скрыть на экране и в уведомлениях.
 
-### Контрольная сумма
+Что изменилось в последней версии, написано в [релизе](https://github.com/MeowKusTrue/doza-releases/releases/latest).
 
-Рядом с APK в каждом релизе лежит файл с тем же именем и окончанием `.sha256`. Сравните указанное в нём значение с SHA-256 скачанного APK.
+## Бесплатно и Pro
 
-## Данные и поддержка
+Бесплатно: до трёх активных препаратов, напоминания, виджеты, будильник и режим противозачаточных.
 
-Данные хранятся на устройстве; вход и синхронизация необязательны. Управление Pro доступно на [сайте Doza](https://doz.hubcore.org).
+Doza Pro снимает лимит и добавляет профили для семьи, статистику за 90 дней, PDF-отчёт врачу, цвета и иконки. Опекуну нужен аккаунт Doza у обоих и Pro хотя бы у одного. Pro оформляется [на сайте](https://doz.hubcore.org/pay) одним платежом, без автопродления.
 
-[Политика конфиденциальности](https://doz.hubcore.org/legal/privacy) · [Оферта](https://doz.hubcore.org/legal/offer)
+## Установка
 
-Связь: **contact@hubcore.org**.
+Проще всего поставить Doza из [RuStore](https://www.rustore.ru/catalog/app/com.doza.app) или [AppGallery](https://appgallery.huawei.com/app/C120235097). Новая версия появляется там после проверки магазином.
 
-Doza помогает следовать назначенному расписанию и не заменяет врача. Режим КОК содержит справочную информацию из инструкций производителей.
+Из APK, нужен Android 7.0 или новее:
 
-## English
+1. Откройте [последний релиз](https://github.com/MeowKusTrue/doza-releases/releases/latest) и скачайте файл `.apk`.
+2. Откройте его и разрешите установку из этого источника, если Android спросит.
+3. Нажмите «Установить».
 
-Doza tracks medicines, vitamins and treatment courses with local reminders, flexible schedules, stock tracking, health notes and PDF reports for your doctor. Core features work offline. The interface supports Russian and English, light and dark themes, and four dose card styles.
+Обновление ставится поверх. **Не удаляйте старую версию:** вместе с ней сотрутся данные на телефоне.
 
-Choose from five background modes with an independent motion setting. Glass cards use a frosted background on supported devices; an opaque material is also available. Address preferences are optional, with neutral wording by default.
+Рядом с APK лежит файл `.sha256`. Сумму скачанного файла в Windows покажет команда `certutil -hashfile doza.apk SHA256`.
 
-[Download the latest APK](https://github.com/MeowKusTrue/doza-releases/releases/latest), open it on your Android device and allow installation from the source you used. To update, install the new APK over the existing app; do not uninstall Doza first, as uninstalling erases its local data. Each release includes the APK's SHA-256 checksum file.
+## Данные и связь
 
-This repository contains Android APK releases and checksums. / В этом репозитории публикуются готовые APK и контрольные суммы.
+Данные хранятся на телефоне, синхронизация необязательна. [Политика конфиденциальности](https://doz.hubcore.org/legal/privacy) · [Оферта](https://doz.hubcore.org/legal/offer)
+
+Вопросы и ошибки: **contact@hubcore.org**
+
+Doza не заменяет врача и не подбирает дозы. Справка о противозачаточных составлена по инструкциям производителей.
+
+Здесь публикуются только готовые APK, исходного кода в этом репозитории нет.

@@ -1,142 +1,73 @@
 <div align="center">
 
-<img src="docs/logo.png" width="96" alt="Doza">
+[Русский](README.md) · **English**
+
+<a href="https://doz.hubcore.org/?lang=en"><img src="docs/hero-en.webp" width="100%" alt="Doza on two phones: today's doses and the monthly calendar"></a>
 
 # Doza
 
-**Medications, vitamins and courses, right on time.**
-Reminders, flexible schedules, statistics, widgets and an alarm. Works offline.
+A tracker for medicines, vitamins and courses on Android. Works offline, no account needed.
 
-[![Latest release](https://img.shields.io/github/v/release/MeowKusTrue/doza-releases?style=for-the-badge&color=cdeb6b&labelColor=141210)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/MeowKusTrue/doza-releases/total?style=for-the-badge&color=cdeb6b&labelColor=141210)](../../releases)
-![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-cdeb6b?style=for-the-badge&labelColor=141210&logo=android&logoColor=white)
-![RU EN](https://img.shields.io/badge/language-RU%20%C2%B7%20EN-cdeb6b?style=for-the-badge&labelColor=141210)
+[![Latest version](https://img.shields.io/github/v/release/MeowKusTrue/doza-releases?style=flat-square&label=version&color=cdeb6b&labelColor=141210)](https://github.com/MeowKusTrue/doza-releases/releases/latest)
 
-[![Download APK](https://img.shields.io/badge/%E2%AC%87%20Download%20APK-latest%20release-cdeb6b?style=for-the-badge&labelColor=141210)](../../releases/latest)
-
-[Website](https://doz.hubcore.org) · [Privacy policy](https://doz.hubcore.org/legal/privacy) · [Русский](README.md)
-
-<img src="docs/hero.png" alt="Doza screens" width="100%">
+**[Download APK](https://github.com/MeowKusTrue/doza-releases/releases/latest)** · [RuStore](https://www.rustore.ru/catalog/app/com.doza.app) · [AppGallery](https://appgallery.huawei.com/app/C120235097) · [Website](https://doz.hubcore.org/?lang=en)
 
 </div>
 
-> The screenshots show the Russian interface. The app is fully available in English.
+## A day with Doza
 
-## Features
+<a href="https://doz.hubcore.org/?lang=en#shots"><img src="docs/day-en.webp" width="100%" alt="Clip: from the morning dose at 08:02 to the monthly statistics at 22:40"></a>
 
-- 🔔 **Reminders.** Exactly at the scheduled minute: mark as taken, skip, snooze or set the actual time. Repeats, quiet hours, important medications.
-- 🗓 **Flexible schedules.** Daily, on selected weekdays, every N days, cycles, as needed. Several doses a day, with food / fasting / before bed, a course of N days or until a date, stock and a "running low" threshold.
-- 💊 **Medication database.** Suggestions while you type, dosage forms and doses (including fractions of a tablet), a package photo with background removal.
-- 📊 **Statistics.** Taken on plan, streaks, a day-by-day calendar, a PDF report for your doctor.
-- 🩺 **Contraceptive pill mode.** A reference based on manufacturers' instructions: 21/7, 24/4 and other packs, pack day, intake window, missed pill reference. Informational only, not medical advice.
-- 🧩 **Widgets and alarm.** Next dose, day, week and pill pack widgets on the home screen. If reminders are ignored, a loud alarm and a full-screen window kick in.
-- 🕶 **Privacy.** A mode that hides medication names on screen and in notifications, plus biometric or PIN lock.
-- 📴 **Offline and sync.** Data lives on your device, no internet needed. An account and cross-device sync are optional.
-- 🌗 **Dark and light themes**, accent colors and wallpaper colors (Android 12+).
+On the [website](https://doz.hubcore.org/?lang=en) you can step through this day yourself, in the dark or light theme.
 
-## Screenshots
+## Screens
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="docs/screens/01-today.png" alt="Today"><br><sub><b>Today.</b> Next dose, day progress and the pill pack card</sub></td>
-<td align="center" width="33%"><img src="docs/screens/03-add-medication.png" alt="New medication"><br><sub><b>New medication.</b> Form, dose, schedule</sub></td>
-<td align="center" width="33%"><img src="docs/screens/04-drug-search.png" alt="Database search"><br><sub><b>Medication database.</b> Suggestions as you type</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/08-medications.png" alt="Medication list"><br><sub><b>Courses.</b> Active medications, course and archive</sub></td>
-<td align="center"><img src="docs/screens/09-medication-card.png" alt="Medication card"><br><sub><b>Medication card.</b> Course, stock, calendar</sub></td>
-<td align="center"><img src="docs/screens/07-photo-cutout.png" alt="Package photo"><br><sub><b>Package photo.</b> Background removal</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/10-cok-pack.png" alt="Pill pack"><br><sub><b>Pill pack mode.</b> Pack day and calendar</sub></td>
-<td align="center"><img src="docs/screens/14-stats.png" alt="Statistics"><br><sub><b>Statistics.</b> On-plan rate, streaks, calendar</sub></td>
-<td align="center"><img src="docs/screens/20-edit-dose-sheet.png" alt="Edit dose"><br><sub><b>Edit a dose.</b> Date and time taken</sub></td>
-</tr>
-</table>
+| | | | |
+| --- | --- | --- | --- |
+| <img src="docs/screens/en/01-take.webp" alt="Marking a dose with the slider"> | <img src="docs/screens/en/02-day.webp" alt="All doses for today"> | <img src="docs/screens/en/03-stock.webp" alt="Medicine supply"> | <img src="docs/screens/en/04-calendar.webp" alt="Dose calendar"> |
+| <img src="docs/screens/en/05-stats.webp" alt="Statistics for 30 days"> | <img src="docs/screens/en/06-note.webp" alt="Wellbeing note"> | <img src="docs/screens/en/07-report.webp" alt="Doctor report"> | <img src="docs/screens/en/08-look.webp" alt="Appearance settings"> |
 
-<details>
-<summary>More screenshots</summary>
+The screenshots show demo data.
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="docs/screens/05-schedule.png" alt="Schedule"><br><sub>Schedule: several doses a day</sub></td>
-<td align="center" width="33%"><img src="docs/screens/06-dose.png" alt="Dose"><br><sub>Dose, including tablet fractions</sub></td>
-<td align="center" width="33%"><img src="docs/screens/02-today-doses.png" alt="Doses of the day"><br><sub>Doses of the day: taken, skipped, pending</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/11-cok-setup.png" alt="Pack setup"><br><sub>Pack: where you are in the pack</sub></td>
-<td align="center"><img src="docs/screens/13-cok-scheme.png" alt="Pack schemes"><br><sub>Pack: regimens</sub></td>
-<td align="center"><img src="docs/screens/12-cok-guide.png" alt="Missed pill reference"><br><sub>Pack: missed pill reference</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/18-alarm.png" alt="Alarm"><br><sub>Alarm</sub></td>
-<td align="center"><img src="docs/screens/19-alarm-sound.png" alt="Alarm sound"><br><sub>Alarm sound</sub></td>
-<td align="center"><img src="docs/screens/17-privacy.png" alt="Privacy mode"><br><sub>Privacy mode</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/15-settings.png" alt="Settings"><br><sub>Settings and appearance</sub></td>
-<td align="center"><img src="docs/screens/16-settings-health.png" alt="Profiles and data"><br><sub>Profiles, data, security</sub></td>
-<td align="center"><img src="docs/screens/21-about.png" alt="About"><br><sub>About</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/light-01-today.png" alt="Light theme: Today"><br><sub>Light theme</sub></td>
-<td align="center"><img src="docs/screens/light-02-medications.png" alt="Light theme: Courses"><br><sub>Light theme</sub></td>
-<td align="center"><img src="docs/screens/22-pro.png" alt="Doza Pro"><br><sub>Doza Pro</sub></td>
-</tr>
-</table>
+## What it does
 
-<p align="center"><img src="docs/screens/26-widgets.png" alt="Widgets" width="33%"><br><sub>Widgets: day, week, pill pack</sub></p>
+- **Reminders and alarm.** Mark a dose right in the notification, or snooze it for 10, 30 or 60 minutes.
+- **Schedules.** Every day, on weekdays you pick, every few days, once a month, in cycles or as needed.
+- **Supply and prescriptions.** Doza counts what's left and reminds you when to buy more and when a prescription runs out.
+- **Birth control and cycle.** Pack day, pill time, a missed pill reference and a cycle calendar.
+- **Wellbeing and measurements.** Symptoms, blood pressure, pulse, sugar, weight and temperature.
+- **Carer.** Someone close gets an alert if a dose isn't marked.
+- **Widgets.** The next dose and today's list on your home screen.
+- **Privacy.** Medicine names can be hidden on screen and in notifications.
 
-</details>
+See the [latest release](https://github.com/MeowKusTrue/doza-releases/releases/latest) for what changed. Release notes are in Russian.
 
-## Download
+## Free and Pro
 
-1. Open the [latest release](../../releases/latest) on your phone and download `doza-<version>.apk`.
-2. Open the file. Android will ask you to allow installing from unknown sources for your browser or file manager:
-   - **Settings → Apps → Special access → Install unknown apps** (the path depends on the manufacturer), pick your browser and turn on "Allow from this source".
-3. Tap "Install" and open Doza.
-4. Afterwards you can revoke the permission for the browser again.
+Free: up to three active medicines, reminders, widgets, the alarm and birth control mode.
 
-> The APK is installed outside Google Play, and enabling unknown sources lowers your phone's protection. Download the file only from this repository or from [doz.hubcore.org](https://doz.hubcore.org).
+Doza Pro removes the limit and adds family profiles, 90-day statistics, a PDF report for your doctor, colors and app icons. The carer feature needs a Doza account on both sides and Pro on at least one. You get Pro [on the website](https://doz.hubcore.org/pay?lang=en) with a single payment and no auto-renewal.
 
-**Requirements:** Android 7.0 or newer.
+## Install
 
-### Verify SHA-256
+The easiest way is [RuStore](https://www.rustore.ru/catalog/app/com.doza.app) or [AppGallery](https://appgallery.huawei.com/app/C120235097). New versions appear there after the store's review.
 
-SHA-256 of version `1.0.0`:
+From the APK, on Android 7.0 or newer:
 
-```
-249d58d1167ae5b66f5389538a077a9cc5b0eed1e5cd9e361322b25d167b15e4
-```
+1. Open the [latest release](https://github.com/MeowKusTrue/doza-releases/releases/latest) and download the `.apk` file.
+2. Open it and allow installs from this source if Android asks.
+3. Tap Install.
 
-The hash is also attached to the release (`doza-<version>.apk.sha256`). Compare it with the hash of the file you downloaded:
+Updates install over the top. **Don't uninstall the old version:** that erases the data on your phone.
 
-- Windows (PowerShell): `Get-FileHash doza-1.0.0.apk -Algorithm SHA256`
-- Linux, macOS, Termux: `sha256sum doza-1.0.0.apk`
+Each APK comes with a `.sha256` file. On Windows, `certutil -hashfile doza.apk SHA256` shows the checksum of your download.
 
-If the hashes differ, do not install the file.
+## Data and contact
 
-## Auto-update
+Your data stays on your phone, and sync is optional. [Privacy policy](https://doz.hubcore.org/legal/privacy) · [Terms](https://doz.hubcore.org/legal/offer)
 
-The app checks this repository for new versions itself (toggle in "More → About") and installs them after verifying SHA-256. Updates are signed with the same key as the first install, so they install over the top without losing data. Automatic checks can be turned off, and you can check manually at any time.
+Questions and bugs: **contact@hubcore.org**
 
-## Privacy and data
+Doza doesn't replace a doctor or choose doses. The birth control reference is based on manufacturers' instructions.
 
-- Schedules, medications and dose logs are stored on your device. The app needs no internet to work.
-- Sign-in and cross-device sync are optional.
-- The app has no purchases or prices, Pro payment happens on the website.
-- Details: [privacy policy](https://doz.hubcore.org/legal/privacy).
-
-## Pro
-
-Up to 3 active medications are free. **Doza Pro** removes the limit and adds profiles for the whole family, 90-day statistics broken down by medication, a PDF report for your doctor, accent colors and app icons. Reminders, widgets, the alarm and the pill pack mode stay free. Pro payment on the website is coming soon.
-
-## Support
-
-Questions, bugs and ideas: **contact@hubcore.org**
-
-## Disclaimer
-
-Doza gives no medical advice, does not choose doses and does not replace a doctor. Take medications as prescribed. The pill pack mode is a reference based on manufacturers' instructions, not a prescription.
-
-Only ready-made APKs are published here, there is no source code in this repository.
+Only ready-made APKs are published here. This repository has no source code.
