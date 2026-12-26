@@ -22,10 +22,16 @@ On the [website](https://doz.hubcore.org/?lang=en) you can step through this day
 
 ## Screens
 
-| | | | |
-| --- | --- | --- | --- |
-| <img src="docs/screens/en/01-take.webp" alt="Marking a dose with the slider"> | <img src="docs/screens/en/02-day.webp" alt="All doses for today"> | <img src="docs/screens/en/03-stock.webp" alt="Medicine supply"> | <img src="docs/screens/en/04-calendar.webp" alt="Dose calendar"> |
-| <img src="docs/screens/en/05-stats.webp" alt="Statistics for 30 days"> | <img src="docs/screens/en/06-note.webp" alt="Wellbeing note"> | <img src="docs/screens/en/07-report.webp" alt="Doctor report"> | <img src="docs/screens/en/08-look.webp" alt="Appearance settings"> |
+<p align="center">
+<img width="24%" src="docs/screens/en/01-take.webp" alt="Marking a dose with the slider">
+<img width="24%" src="docs/screens/en/02-day.webp" alt="All doses for today">
+<img width="24%" src="docs/screens/en/03-stock.webp" alt="Medicine supply">
+<img width="24%" src="docs/screens/en/04-calendar.webp" alt="Dose calendar">
+<img width="24%" src="docs/screens/en/05-stats.webp" alt="Statistics for 30 days">
+<img width="24%" src="docs/screens/en/06-note.webp" alt="Wellbeing note">
+<img width="24%" src="docs/screens/en/07-report.webp" alt="Doctor report">
+<img width="24%" src="docs/screens/en/08-look.webp" alt="Appearance settings">
+</p>
 
 The screenshots show demo data.
 

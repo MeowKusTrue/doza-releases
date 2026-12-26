@@ -22,10 +22,16 @@
 
 ## Экраны
 
-| | | | |
-| --- | --- | --- | --- |
-| <img src="docs/screens/ru/01-take.webp" alt="Отметка приёма слайдером"> | <img src="docs/screens/ru/02-day.webp" alt="Все приёмы на сегодня"> | <img src="docs/screens/ru/03-stock.webp" alt="Остаток лекарства"> | <img src="docs/screens/ru/04-calendar.webp" alt="Календарь приёмов"> |
-| <img src="docs/screens/ru/05-stats.webp" alt="Статистика за 30 дней"> | <img src="docs/screens/ru/06-note.webp" alt="Заметка о самочувствии"> | <img src="docs/screens/ru/07-report.webp" alt="Отчёт для врача"> | <img src="docs/screens/ru/08-look.webp" alt="Настройки внешнего вида"> |
+<p align="center">
+<img width="24%" src="docs/screens/ru/01-take.webp" alt="Отметка приёма слайдером">
+<img width="24%" src="docs/screens/ru/02-day.webp" alt="Все приёмы на сегодня">
+<img width="24%" src="docs/screens/ru/03-stock.webp" alt="Остаток лекарства">
+<img width="24%" src="docs/screens/ru/04-calendar.webp" alt="Календарь приёмов">
+<img width="24%" src="docs/screens/ru/05-stats.webp" alt="Статистика за 30 дней">
+<img width="24%" src="docs/screens/ru/06-note.webp" alt="Заметка о самочувствии">
+<img width="24%" src="docs/screens/ru/07-report.webp" alt="Отчёт для врача">
+<img width="24%" src="docs/screens/ru/08-look.webp" alt="Настройки внешнего вида">
+</p>
 
 На снимках демонстрационные данные.
 
